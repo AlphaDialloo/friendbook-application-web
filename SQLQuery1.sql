@@ -1,0 +1,10 @@
+﻿CREATE TABLE Membres (
+    ID INT IDENTITY(1,1) PRIMARY KEY,
+    NomUtilisateur NVARCHAR(50) NOT NULL UNIQUE,
+    MotDePasse NVARCHAR(100) NOT NULL,
+    Sexe NVARCHAR(10) NOT NULL,
+    CategorieAge NVARCHAR(20) NOT NULL,
+    GroupeEthnique NVARCHAR(50) NULL,
+    Raison NVARCHAR(50) NOT NULL,
+    DateInscription DATETIME DEFAULT GETDATE()
+);
